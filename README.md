@@ -2,11 +2,11 @@
 
 # One Line: The Funniest Reason You Are Running Late Today
 
-> I'm late because my neighbour's parrot learned my name, shouted it at my cat, and I had to stay home until the household chain of command was restored.
+> Sorry I'm late — my neighbour's parrot learned to shout my name, my cat answers to it now, and I had to stay until we settled which of us was being called.
 
 ## Why it works
 
-No traffic, no alarm: a parrot, a cat, and a household chain of command give the lateness a vivid, specific cause. Revision note: the draft is being tightened so the identity confusion, not the explanation, carries the ending.
+No traffic, no alarm: a neighbour's parrot shouting your name while your cat answers to it is vivid, specific, and instantly pictured, and the identity dispute gives the lateness a reason to linger. Revision note: the first draft ended on restoring a "household chain of command", which explained the joke; I replaced that with the cat answering to the name, then tightened the tail to "which of us was being called" so the confusion itself is the punchline.
 
 ## Run
 
